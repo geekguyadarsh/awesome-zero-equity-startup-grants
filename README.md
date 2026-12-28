@@ -1,10 +1,10 @@
 # Awesome Zero-Equity Startup Grants & AI Credits
 
-![Programs](https://img.shields.io/badge/verified%200%25--equity%20programs-377-2ea44f) ![Equity](https://img.shields.io/badge/equity%20taken-0%25-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
+![Programs](https://img.shields.io/badge/verified%200%25--equity%20programs-378-2ea44f) ![Equity](https://img.shields.io/badge/equity%20taken-0%25-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
-A curated, open dataset of **377 verified 0%-equity programs** for founders worldwide: startup grants, AI API credits, cloud credits, fellowships, and SaaS perks. None of them take equity.
+A curated, open dataset of **378 verified 0%-equity programs** for founders worldwide: startup grants, AI API credits, cloud credits, fellowships, and SaaS perks. None of them take equity.
 
-Maintained by [ZeroEquity](https://zeroequity.fund), a free directory of non-dilutive startup funding. Each program below links to its ZeroEquity page with eligibility details, deadlines and application gotchas, plus the official application page.
+Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of non-dilutive startup funding for founders worldwide. Each program below links to its ZeroEquity page with eligibility details, deadlines and application gotchas, plus the official application page.
 
 - **Find what you qualify for:** [Free Funding Calculator and Draft Preview](https://zeroequity.fund/calculator)
 - **Learn how to apply:** [60 Founder Guides](https://zeroequity.fund/blog) on stacking credits, writing grant applications and avoiding rejections
@@ -19,24 +19,25 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a free directory of non-dil
 
 | Category | Programs | Share |
 | --- | ---: | ---: |
-| [AI Credits](#ai-credits) | 61 | 16.2% |
-| [Cloud Credits](#cloud-credits) | 79 | 21.0% |
-| [Government Grants](#government-grants) | 87 | 23.1% |
-| [Private Grants](#private-grants) | 50 | 13.3% |
-| [Fellowships](#fellowships) | 24 | 6.4% |
-| [SaaS and Startup Perks](#saas-and-startup-perks) | 76 | 20.2% |
-| **Total** | **377** | **100%** |
+| [AI Credits](#ai-credits) | 61 | 16.1% |
+| [Cloud Credits](#cloud-credits) | 79 | 20.9% |
+| [Government Grants](#government-grants) | 88 | 23.3% |
+| [Private Grants](#private-grants) | 50 | 13.2% |
+| [Fellowships](#fellowships) | 24 | 6.3% |
+| [SaaS and Startup Perks](#saas-and-startup-perks) | 76 | 20.1% |
+| **Total** | **378** | **100%** |
 
-- 274 of 377 programs accept rolling applications.
-- 209 of 377 programs are marked solo founder friendly.
-- 268 of 377 programs are open globally; the rest are limited to specific countries or regions (see the Regions column in the data files).
-- Most recent verification date in the dataset: 2026-12-25.
+- 272 of 378 programs accept rolling applications.
+- 5 of 378 programs are marked closed to new applications (see the Deadline column); where the provider replaced a closed program, the data files name the replacement in `replacedBy`.
+- 209 of 378 programs are marked solo founder friendly.
+- 268 of 378 programs are open globally; the rest are limited to specific countries or regions (see the Regions column in the data files).
+- Most recent verification date in the dataset: 2026-12-28.
 
 ## Contents
 
 - [AI Credits](#ai-credits) (61)
 - [Cloud Credits](#cloud-credits) (79)
-- [Government Grants](#government-grants) (87)
+- [Government Grants](#government-grants) (88)
 - [Private Grants](#private-grants) (50)
 - [Fellowships](#fellowships) (24)
 - [SaaS and Startup Perks](#saas-and-startup-perks) (76)
@@ -219,10 +220,11 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a free directory of non-dil
 | [DARPA Small Business Programs (SBIR/STTR)](https://zeroequity.fund/program/darpa-sbir-sttr) | DARPA (U.S. Department of Defense) | Up to $2,000,000+ | 0% | MVP / Pre-revenue, Early Revenue | Cohort | [Official](https://www.darpa.mil/work-with-us/communities/small-business) |
 | [DHS S&T SBIR Program](https://zeroequity.fund/program/dhs-sbir) | U.S. Department of Homeland Security (S&T) | Up to $150,000 (Phase I) / $1,000,000 (Phase II) | 0% | MVP / Pre-revenue, Early Revenue | Cohort | [Official](https://www.dhs.gov/science-and-technology/sbir) |
 | [ED/IES SBIR Program (EdTech)](https://zeroequity.fund/program/ed-sbir) | U.S. Department of Education (IES) | Up to $1,250,000 (Phase I + Phase II combined) | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Cohort | [Official](https://ies.ed.gov/funding/research/programs/small-business-innovation-research-sbir) |
+| [EDGE Grant](https://zeroequity.fund/program/enterprise-sg-edge) | Enterprise Singapore | Up to S$100,000 per year; up to 70% support for SMEs, up to 50% for non-SMEs | 0% | Early Revenue | Rolling | [Official](https://www.enterprisesg.gov.sg/financial-support/edge-grant) |
 | [EIC Accelerator Grant (Horizon Europe)](https://zeroequity.fund/program/eic-accelerator-grant) | European Innovation Council | Up to €2,500,000 non-dilutive grant (grant-only option) | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) |
 | [EIC Pathfinder (Horizon Europe)](https://zeroequity.fund/program/eic-pathfinder-horizon) | European Innovation Council | Up to €4,000,000 | 0% | Idea / Pre-incorporation, MVP / Pre-revenue | Cohort | [Official](https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en) |
 | [EIC Transition (Horizon Europe)](https://zeroequity.fund/program/eic-transition-horizon) | European Innovation Council | Up to €2,500,000 | 0% | MVP / Pre-revenue, Early Revenue | Cohort | [Official](https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en) |
-| [Enterprise Development Grant (EDG)](https://zeroequity.fund/program/enterprise-sg-edg) | Enterprise Singapore | Up to 50%–70% project cost | 0% | Early Revenue | Rolling | [Official](https://www.enterprisesg.gov.sg/financial-support/enterprise-development-grant) |
+| [Enterprise Development Grant (EDG)](https://zeroequity.fund/program/enterprise-sg-edg) | Enterprise Singapore | Up to 50%–70% project cost | 0% | Early Revenue | Closed (2026-09-29), replaced by [EDGE Grant](https://zeroequity.fund/program/enterprise-sg-edge) | [Official](https://www.enterprisesg.gov.sg/financial-support/enterprise-development-grant) |
 | [Enterprise Ireland New Frontiers](https://zeroequity.fund/program/enterprise-ireland-new-frontiers) | Enterprise Ireland | Tax-free non-dilutive founder stipend + 6-month programme | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Solo Founder Friendly | Cohort | [Official](https://www.newfrontiers.ie/about) |
 | [Enterprise Singapore Co-Innovation Programmes (CIP)](https://zeroequity.fund/program/singapore-esg-cip) | Enterprise Singapore | Up to 70% non-dilutive qualifying R&D cost support | 0% | MVP / Pre-revenue, Early Revenue | Cohort | [Official](https://www.enterprisesg.gov.sg/grow-your-business/innovate-with-us/market-access-and-networks/global-innovation-alliance/cip-programmes) |
 | [ERC Proof of Concept Grant](https://zeroequity.fund/program/erc-proof-of-concept) | European Research Council | €150,000 | 0% | Idea / Pre-incorporation, MVP / Pre-revenue | Cohort | [Official](https://erc.europa.eu/apply-grant/proof-concept) |
@@ -238,12 +240,12 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a free directory of non-dil
 | [Innovate UK Innovation Funding Service](https://zeroequity.fund/program/innovate-uk-funding-competitions) | Innovate UK (UKRI) | £50,000–£2,000,000+ | 0% | MVP / Pre-revenue, Early Revenue | Cohort | [Official](https://apply-for-innovation-funding.service.gov.uk/competition/search) |
 | [Innovation Victoria Startup Funding](https://zeroequity.fund/program/innovation-victoria-funding) | Innovation Victoria (Victorian Government) | Varies by grant stream | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Early Revenue | Cohort | [Official](https://www.innovationvictoria.com/welcome) |
 | [Innovative Solutions Canada (ISC)](https://zeroequity.fund/program/innovative-solutions-canada) | Innovation, Science and Economic Development Canada | Up to CAD $1,150,000 | 0% | MVP / Pre-revenue, Early Revenue | Cohort | [Official](https://ised-isde.canada.ca/site/innovative-solutions-canada/en) |
-| [Karnataka ELEVATE Minorities 2026](https://zeroequity.fund/program/karnataka-elevate-minorities) | Dept. of Electronics, IT, BT & S&T, Government of Karnataka | Up to ₹50 Lakh | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Early Revenue | Fixed (2026-12-21) | [Official](https://elevate.startupkarnataka.in/#minorities) |
-| [Karnataka ELEVATE NxT (DeepTech Grant-in-Aid)](https://zeroequity.fund/program/karnataka-elevate-nxt) | Dept. of Electronics, IT, BT & S&T, Government of Karnataka | Up to ₹1 Crore | 0% | MVP / Pre-revenue, Early Revenue | Fixed (2026-12-21) | [Official](https://elevate.startupkarnataka.in/) |
+| [Karnataka ELEVATE Minorities 2026](https://zeroequity.fund/program/karnataka-elevate-minorities) | Dept. of Electronics, IT, BT & S&T, Government of Karnataka | Up to ₹50 Lakh | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Early Revenue | Closed (2026-12-21) | [Official](https://elevate.startupkarnataka.in/#minorities) |
+| [Karnataka ELEVATE NxT (DeepTech Grant-in-Aid)](https://zeroequity.fund/program/karnataka-elevate-nxt) | Dept. of Electronics, IT, BT & S&T, Government of Karnataka | Up to ₹1 Crore | 0% | MVP / Pre-revenue, Early Revenue | Closed (2026-12-21) | [Official](https://elevate.startupkarnataka.in/) |
 | [Karnataka ELEVATE Unnati 2026](https://zeroequity.fund/program/karnataka-elevate-unnati) | Dept. of Electronics, IT, BT & S&T, Government of Karnataka | Up to ₹50 Lakh | 0% | MVP / Pre-revenue, Early Revenue | Fixed (2027-01-04) | [Official](https://elevate.startupkarnataka.in/#unnati) |
 | [Kerala Startup Mission Idea Grant](https://zeroequity.fund/program/kerala-startup-mission-idea-grant) | Kerala Startup Mission (KSUM) | Up to ₹3 Lakh | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Solo Founder Friendly | Cohort | [Official](https://startupmission.kerala.gov.in/schemes/idea-grant) |
 | [Kerala Startup Mission Productisation Grant](https://zeroequity.fund/program/kerala-startup-mission-productisation-grant) | Kerala Startup Mission (KSUM) | Up to ₹7 Lakh (up to ₹12 Lakh for women-majority startups) | 0% | MVP / Pre-revenue | Cohort | [Official](https://startupmission.kerala.gov.in/schemes/productisation-grant) |
-| [Market Readiness Assistance (MRA) Grant](https://zeroequity.fund/program/enterprise-sg-mra) | Enterprise Singapore | Up to S$100,000 | 0% | Early Revenue | Rolling | [Official](https://www.enterprisesg.gov.sg/financial-support/market-readiness-assistance-grant) |
+| [Market Readiness Assistance (MRA) Grant](https://zeroequity.fund/program/enterprise-sg-mra) | Enterprise Singapore | Up to S$100,000 | 0% | Early Revenue | Closed (2026-09-29), replaced by [EDGE Grant](https://zeroequity.fund/program/enterprise-sg-edge) | [Official](https://www.enterprisesg.gov.sg/financial-support/market-readiness-assistance-grant) |
 | [MAS FSTI Grants for FinTech Innovation](https://zeroequity.fund/program/singapore-mas-fsti) | Monetary Authority of Singapore (MAS) | Up to SGD $400,000+ (POC) / up to 50%–70% co-funding | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.mas.gov.sg/development/fintech/grants-for-innovation) |
 | [MassCEC Catalyst Program](https://zeroequity.fund/program/masscec-catalyst) | Massachusetts Clean Energy Center (MassCEC) | Up to $75,000 non-dilutive grant | 0% | Idea / Pre-incorporation, MVP / Pre-revenue | Cohort | [Official](https://www.masscec.com/program/catalyst) |
 | [MeitY GENESIS (Gen-Next Support for Innovative Startups)](https://zeroequity.fund/program/meity-genesis) | MeitY Startup Hub, Ministry of Electronics & IT | EiR, pilot, investment and deep-tech support (₹10 lakh–₹1 crore by component, per third-party listing) | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Early Revenue, DPIIT Registered | Cohort | [Official](https://msh.meity.gov.in/schemes/genesis) |
@@ -266,7 +268,7 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a free directory of non-dil
 | [Ohio Third Frontier Technology Validation & Start-Up Fund](https://zeroequity.fund/program/ohio-third-frontier) | Ohio Department of Development | Up to $150,000–$200,000 (via TVSF & regional partners) | 0% | Idea / Pre-incorporation, MVP / Pre-revenue | Cohort | [Official](https://development.ohio.gov/business/third-frontier-and-technology) |
 | [One North Carolina Small Business Program](https://zeroequity.fund/program/nc-one-sbir-matching) | North Carolina Department of Commerce | Up to $100,000 non-dilutive SBIR/STTR matching grant | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.commerce.nc.gov/grants-incentives/technology-funds/one-north-carolina-small-business-program) |
 | [Ontario Centre of Innovation (OCI) Programs](https://zeroequity.fund/program/ontario-centre-of-innovation) | Ontario Centre of Innovation | Up to CAD $500,000 | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.oc-innovation.ca/programs/) |
-| [Productivity Solutions Grant (PSG)](https://zeroequity.fund/program/enterprise-sg-psg) | Enterprise Singapore | Up to S$30,000 | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.enterprisesg.gov.sg/financial-support/productivity-solutions-grant) |
+| [Productivity Solutions Grant (PSG)](https://zeroequity.fund/program/enterprise-sg-psg) | Enterprise Singapore | Up to S$30,000 | 0% | MVP / Pre-revenue, Early Revenue | Closed (2026-09-29), replaced by [EDGE Grant](https://zeroequity.fund/program/enterprise-sg-edge) | [Official](https://www.enterprisesg.gov.sg/financial-support/productivity-solutions-grant) |
 | [Rajasthan iStart Ideation Grant (Pre-Seed)](https://zeroequity.fund/program/rajasthan-istart-ideation-grant) | iStart Rajasthan, Dept. of IT & Communication, Government of Rajasthan | ₹2.4 Lakh (+₹60,000 for women-led startups) | 0% | Idea / Pre-incorporation, Solo Founder Friendly | Rolling | [Official](https://istart.rajasthan.gov.in/funding-incentives) |
 | [Scale AI Project Co-Funding (Canada)](https://zeroequity.fund/program/canada-scale-ai) | Scale AI (Canada's AI Global Innovation Cluster) | Non-dilutive reimbursement up to 50% of eligible AI project costs | 0% | Early Revenue | Rolling | [Official](https://www.scaleai.ca/projects/) |
 | [South Australia Seed-Start Grant](https://zeroequity.fund/program/australia-sa-seed-start) | Government of South Australia (business.gov.au) | AUD $50,000–$500,000 non-dilutive matched grant | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://business.gov.au/grants-and-programs/research-commercialisation-and-startup-fund-sa) |

@@ -6,6 +6,7 @@ Every program, amount, category, region, deadline and URL is copied from that fi
 """
 import argparse
 import csv
+import datetime
 import json
 import os
 from collections import Counter
@@ -52,7 +53,22 @@ def public_record(p):
         "url": p["officialUrl"],
         "zeroequityUrl": f"{SITE}/program/{p['slug']}",
         "verifiedAt": p.get("verifiedAt"),
+        "replacedBy": p.get("replacedBy"),
     }
+
+
+def is_closed(r, today):
+    """A program is closed when its own deadline text says so, or its fixed deadline date has passed."""
+    text = (r.get("deadlineText") or "").strip().lower()
+    if text.startswith("closed"):
+        return True
+    d = (r.get("deadlineDate") or "")[:10]
+    if r.get("deadlineType") == "Fixed" and d:
+        try:
+            return datetime.date.fromisoformat(d) < today
+        except ValueError:
+            return False
+    return False
 
 
 def equity_short(equity):
@@ -70,6 +86,9 @@ def build_readme(records):
     solo = sum(1 for r in records if "Solo Founder Friendly" in r["stages"])
     global_n = sum(1 for r in records if "Global" in r["regions"])
     verified = max((r["verifiedAt"] or "") for r in records)
+    today = datetime.date.today()
+    names = {r["slug"]: r["name"] for r in records}
+    closed = sum(1 for r in records if is_closed(r, today))
 
     L = []
     L.append("# Awesome Zero-Equity Startup Grants & AI Credits")
@@ -78,7 +97,7 @@ def build_readme(records):
     L.append("")
     L.append(f"A curated, open dataset of **{total} verified 0%-equity programs** for founders worldwide: startup grants, AI API credits, cloud credits, fellowships, and SaaS perks. None of them take equity.")
     L.append("")
-    L.append(f"Maintained by [ZeroEquity]({SITE}), a free directory of non-dilutive startup funding. Each program below links to its ZeroEquity page with eligibility details, deadlines and application gotchas, plus the official application page.")
+    L.append(f"Maintained by [ZeroEquity]({SITE}), a 100% free directory of non-dilutive startup funding for founders worldwide. Each program below links to its ZeroEquity page with eligibility details, deadlines and application gotchas, plus the official application page.")
     L.append("")
     L.append(f"- **Find what you qualify for:** [Free Funding Calculator and Draft Preview]({SITE}/calculator)")
     L.append(f"- **Learn how to apply:** [{60} Founder Guides]({SITE}/blog) on stacking credits, writing grant applications and avoiding rejections")
@@ -99,6 +118,8 @@ def build_readme(records):
     L.append(f"| **Total** | **{total}** | **100%** |")
     L.append("")
     L.append(f"- {rolling} of {total} programs accept rolling applications.")
+    if closed:
+        L.append(f"- {closed} of {total} programs are marked closed to new applications (see the Deadline column); where the provider replaced a closed program, the data files name the replacement in `replacedBy`.")
     L.append(f"- {solo} of {total} programs are marked solo founder friendly.")
     L.append(f"- {global_n} of {total} programs are open globally; the rest are limited to specific countries or regions (see the Regions column in the data files).")
     if verified:
@@ -120,9 +141,16 @@ def build_readme(records):
         L.append("| --- | --- | --- | --- | --- | --- | --- |")
         for r in rows:
             stages = ", ".join(clean(s) for s in r["stages"]) or "-"
-            deadline = clean(r["deadlineType"])
-            if r.get("deadlineDate"):
-                deadline += f" ({clean(r['deadlineDate'])[:10]})"
+            if is_closed(r, today):
+                deadline = "Closed"
+                if r.get("deadlineDate"):
+                    deadline += f" ({clean(r['deadlineDate'])[:10]})"
+                if r.get("replacedBy"):
+                    deadline += f", replaced by [{clean(names.get(r['replacedBy'], r['replacedBy']))}]({SITE}/program/{r['replacedBy']})"
+            else:
+                deadline = clean(r["deadlineType"])
+                if r.get("deadlineDate"):
+                    deadline += f" ({clean(r['deadlineDate'])[:10]})"
             L.append(
                 f"| [{clean(r['name'])}]({r['zeroequityUrl']}) | {clean(r['provider'])} | {clean(r['maxValue'])} | "
                 f"{equity_short(r['equity'])} | {stages} | {deadline} | [Official]({r['url']}) |"
@@ -153,15 +181,21 @@ def main():
         source = source["programs"]
     records = [public_record(p) for p in source]
     records.sort(key=lambda r: (r["category"], r["name"].lower()))
+    today = datetime.date.today()
 
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
+    out = []
+    for r in records:
+        rec = dict(r)
+        rec["status"] = "closed" if is_closed(r, today) else "open"
+        out.append(rec)
     with open(os.path.join(ROOT, "data", "programs.json"), "w", encoding="utf-8") as f:
-        json.dump(records, f, ensure_ascii=False, indent=2)
+        json.dump(out, f, ensure_ascii=False, indent=2)
         f.write("\n")
 
     fields = ["slug", "name", "provider", "category", "maxValue", "maxValueUsd", "equity", "deadlineType",
               "deadlineDate", "deadlineText", "regions", "stages", "summary", "eligibility", "url",
-              "zeroequityUrl", "verifiedAt"]
+              "zeroequityUrl", "verifiedAt", "status", "replacedBy"]
     with open(os.path.join(ROOT, "data", "programs.csv"), "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields)
         w.writeheader()
@@ -170,6 +204,8 @@ def main():
             row["regions"] = "; ".join(r["regions"])
             row["stages"] = "; ".join(r["stages"])
             row["eligibility"] = " | ".join(r["eligibility"])
+            row["status"] = "closed" if is_closed(r, today) else "open"
+            row["replacedBy"] = r.get("replacedBy") or ""
             row["deadlineDate"] = r["deadlineDate"] or ""
             w.writerow(row)
 
