@@ -498,6 +498,37 @@
     "status": "open"
   },
   {
+    "slug": "copilotkit-for-startups",
+    "name": "CopilotKit for Startups",
+    "provider": "CopilotKit",
+    "category": "ai-credits",
+    "maxValue": "Up to $10,000 in CopilotKit credits",
+    "maxValueUsd": 10000,
+    "equity": "0% (Non-dilutive)",
+    "deadlineType": "Rolling",
+    "deadlineDate": null,
+    "deadlineText": "Rolling applications",
+    "regions": [
+      "Global"
+    ],
+    "stages": [
+      "MVP / Pre-revenue",
+      "Early Revenue"
+    ],
+    "summary": "Up to $10,000 in pay-as-you-go CopilotKit credits (hosted or self-hosted) for venture-backed startups building AI agents, plus discounted rates as usage grows, a pair-programming session with a CopilotKit engineer and early access to new features.",
+    "eligibility": [
+      "First-time CopilotKit Intelligence customer",
+      "Venture-backed with under $10M total funding and at least $25,000 in seed funding",
+      "Building an agent into a product or internal tool",
+      "Apply with a company email address"
+    ],
+    "url": "https://www.copilotkit.ai/startups",
+    "zeroequityUrl": "https://zeroequity.fund/program/copilotkit-for-startups",
+    "verifiedAt": "2026-12-30",
+    "replacedBy": null,
+    "status": "open"
+  },
+  {
     "slug": "daytona-startups",
     "name": "Daytona for Startups",
     "provider": "Daytona",
@@ -1894,6 +1925,36 @@
     "url": "https://zilliz.com/zilliz-for-startups",
     "zeroequityUrl": "https://zeroequity.fund/program/zilliz-ai-startup-program",
     "verifiedAt": "2026-12-22",
+    "replacedBy": null,
+    "status": "open"
+  },
+  {
+    "slug": "zoom-ai-launchpad",
+    "name": "Zoom AI Launchpad",
+    "provider": "Zoom",
+    "category": "ai-credits",
+    "maxValue": "Up to $150,000 in Zoom AI Services credits (Seed $5,000, Growth $50,000, Scale $150,000)",
+    "maxValueUsd": 150000,
+    "equity": "0% (Non-dilutive)",
+    "deadlineType": "Rolling",
+    "deadlineDate": null,
+    "deadlineText": "Rolling applications",
+    "regions": [
+      "Global"
+    ],
+    "stages": [
+      "MVP / Pre-revenue",
+      "Early Revenue"
+    ],
+    "summary": "Zoom's grant program for AI-first startups: tiered credits for Zoom AI Services (speech-to-text, translation, summarization, decisions and voice agents), valid for 12 months, plus technical support and founder community access.",
+    "eligibility": [
+      "Early- to growth-stage startups building a product with AI at its core",
+      "Working prototype, production product, or clear technical roadmap with a use case for Zoom AI Services APIs",
+      "Open to startups worldwide subject to program terms; prior funding does not disqualify you"
+    ],
+    "url": "https://www.zoom.ai/ai-launchpad",
+    "zeroequityUrl": "https://zeroequity.fund/program/zoom-ai-launchpad",
+    "verifiedAt": "2026-12-29",
     "replacedBy": null,
     "status": "open"
   },
@@ -8527,6 +8588,38 @@
     "url": "https://mentorship.linuxfoundation.org/",
     "zeroequityUrl": "https://zeroequity.fund/program/linux-foundation-lfx-mentorship",
     "verifiedAt": "2026-12-22",
+    "replacedBy": null,
+    "status": "open"
+  },
+  {
+    "slug": "microsoft-imagine-cup-2027",
+    "name": "Microsoft Imagine Cup 2027",
+    "provider": "Microsoft for Startups",
+    "category": "private-grant",
+    "maxValue": "1st place: $250,000 cash + $1M in Microsoft startup credits",
+    "maxValueUsd": 250000,
+    "equity": "0% (Non-dilutive)",
+    "deadlineType": "Fixed",
+    "deadlineDate": "2027-02-28T23:59:00Z",
+    "deadlineText": "Applications open through 28 February 2027",
+    "regions": [
+      "Global"
+    ],
+    "stages": [
+      "MVP / Pre-revenue",
+      "Early Revenue"
+    ],
+    "summary": "Microsoft's global startup competition for early-stage software companies building on Azure, with a $250,000 first prize plus $1M in startup credits and cash prizes for 2nd, 3rd and Top Student Startup across seven categories, including Developer Tools and Student Startup.",
+    "eligibility": [
+      "Registered legal entity founded on or after 2 November 2024 that has not raised Series C or later",
+      "All entrants 18 or older; founders do not need to be students (Student Startup is its own category)",
+      "Software product with commercial potential; apply via Award Force with an Azure subscription",
+      "By 28 February 2027 the solution must show at least $1 spend on each of 10 unique eligible Azure services",
+      "Open globally except OFAC-sanctioned countries/regions"
+    ],
+    "url": "https://imaginecup.microsoft.com/",
+    "zeroequityUrl": "https://zeroequity.fund/program/microsoft-imagine-cup-2027",
+    "verifiedAt": "2026-12-30",
     "replacedBy": null,
     "status": "open"
   },

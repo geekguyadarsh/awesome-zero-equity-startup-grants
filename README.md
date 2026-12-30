@@ -1,8 +1,8 @@
 # Awesome Zero-Equity Startup Grants & AI Credits
 
-![Programs](https://img.shields.io/badge/verified%200%25--equity%20programs-378-2ea44f) ![Equity](https://img.shields.io/badge/equity%20taken-0%25-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
+![Programs](https://img.shields.io/badge/verified%200%25--equity%20programs-381-2ea44f) ![Equity](https://img.shields.io/badge/equity%20taken-0%25-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
-A curated, open dataset of **378 verified 0%-equity programs** for founders worldwide: startup grants, AI API credits, cloud credits, fellowships, and SaaS perks. None of them take equity.
+A curated, open dataset of **381 verified 0%-equity programs** for founders worldwide: startup grants, AI API credits, cloud credits, fellowships, and SaaS perks. None of them take equity.
 
 Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of non-dilutive startup funding for founders worldwide. Each program below links to its ZeroEquity page with eligibility details, deadlines and application gotchas, plus the official application page.
 
@@ -19,26 +19,27 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 
 | Category | Programs | Share |
 | --- | ---: | ---: |
-| [AI Credits](#ai-credits) | 61 | 16.1% |
-| [Cloud Credits](#cloud-credits) | 79 | 20.9% |
-| [Government Grants](#government-grants) | 88 | 23.3% |
-| [Private Grants](#private-grants) | 50 | 13.2% |
+| [AI Credits](#ai-credits) | 63 | 16.5% |
+| [Cloud Credits](#cloud-credits) | 79 | 20.7% |
+| [Government Grants](#government-grants) | 88 | 23.1% |
+| [Private Grants](#private-grants) | 51 | 13.4% |
 | [Fellowships](#fellowships) | 24 | 6.3% |
-| [SaaS and Startup Perks](#saas-and-startup-perks) | 76 | 20.1% |
-| **Total** | **378** | **100%** |
+| [SaaS and Startup Perks](#saas-and-startup-perks) | 76 | 19.9% |
+| **Total** | **381** | **100%** |
 
-- 272 of 378 programs accept rolling applications.
-- 5 of 378 programs are marked closed to new applications (see the Deadline column); where the provider replaced a closed program, the data files name the replacement in `replacedBy`.
-- 209 of 378 programs are marked solo founder friendly.
-- 268 of 378 programs are open globally; the rest are limited to specific countries or regions (see the Regions column in the data files).
-- Most recent verification date in the dataset: 2026-12-28.
+- 274 of 381 programs accept rolling applications.
+- 5 of 381 programs are marked closed to new applications (see the Deadline column); where the provider replaced a closed program, the data files name the replacement in `replacedBy`.
+- 209 of 381 programs are marked solo founder friendly.
+- 271 of 381 programs are open globally; the rest are limited to specific countries or regions (see the Regions column in the data files).
+- Most recent verification date in the dataset: 2026-12-30.
+- Last updated: 2026-12-30.
 
 ## Contents
 
-- [AI Credits](#ai-credits) (61)
+- [AI Credits](#ai-credits) (63)
 - [Cloud Credits](#cloud-credits) (79)
 - [Government Grants](#government-grants) (88)
-- [Private Grants](#private-grants) (50)
+- [Private Grants](#private-grants) (51)
 - [Fellowships](#fellowships) (24)
 - [SaaS and Startup Perks](#saas-and-startup-perks) (76)
 - [Contributing](#contributing)
@@ -64,6 +65,7 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 | [Cartesia Startups Grant](https://zeroequity.fund/program/cartesia-startups-grant) | Cartesia | 12 months free Scale tier (96M voice credits/yr + $299/mo Agents) | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.cartesia.ai/startups) |
 | [Claude for Startups](https://zeroequity.fund/program/claude-for-startups) | Anthropic | Up to $45,000 in partner credits and discounts | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Cohort | [Official](https://claude.com/programs/startups) |
 | [CodeRabbit Startup Program](https://zeroequity.fund/program/coderabbit-startup-program) | CodeRabbit | 50% off CodeRabbit Advanced for 6 months (annual plan) | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.coderabbit.ai/startup-program) |
+| [CopilotKit for Startups](https://zeroequity.fund/program/copilotkit-for-startups) | CopilotKit | Up to $10,000 in CopilotKit credits | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.copilotkit.ai/startups) |
 | [Daytona for Startups](https://zeroequity.fund/program/daytona-startups) | Daytona | "$10K straight away on their account and easily up to $100K" in Daytona credits | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.daytona.io/startups) |
 | [Deepgram for Startups](https://zeroequity.fund/program/deepgram-startup-program) | Deepgram | Up to $100,000; direct applicants start at $1,000 | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://deepgram.com/startup-program) |
 | [DeepStart](https://zeroequity.fund/program/deepinfra-deepstart) | DeepInfra | About 50 billion free inference tokens (at DeepSeek V4 Flash prices), usable on any model, valid 1 year | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://deepinfra.com/deepstart) |
@@ -109,6 +111,7 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 | [Vapi for Startups](https://zeroequity.fund/program/vapi-for-startups) | Vapi | Voice AI platform credits for eligible startups | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://vapi.ai/startups) |
 | [You.com Startup Grant Program](https://zeroequity.fund/program/youcom-startup-grant) | You.com | Up to $1,000 in API credits across Web Search, Contents, and Research APIs | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://you.com/startup-grant) |
 | [Zilliz AI Startup Program](https://zeroequity.fund/program/zilliz-ai-startup-program) | Zilliz | Up to $10,000 in Zilliz Cloud credits for 12 months, plus a continued discount after credits are used | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://zilliz.com/zilliz-for-startups) |
+| [Zoom AI Launchpad](https://zeroequity.fund/program/zoom-ai-launchpad) | Zoom | Up to $150,000 in Zoom AI Services credits (Seed $5,000, Growth $50,000, Scale $150,000) | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.zoom.ai/ai-launchpad) |
 
 ## Cloud Credits
 
@@ -317,6 +320,7 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 | [Google Summer of Code (GSoC)](https://zeroequity.fund/program/google-summer-of-code) | Google | $1,500–$6,600 contributor stipend (PPP-adjusted) | 0% | Idea / Pre-incorporation, Solo Founder Friendly | Cohort | [Official](https://summerofcode.withgoogle.com/) |
 | [Interchain Foundation Grants](https://zeroequity.fund/program/cosmos-interchain-grants) | Interchain Foundation | Non-dilutive open-source grants (varies by scope) | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Solo Founder Friendly | Rolling | [Official](https://interchain.io/grants) |
 | [Linux Foundation LFX Mentorship](https://zeroequity.fund/program/linux-foundation-lfx-mentorship) | The Linux Foundation | $3,000–$6,600 non-dilutive mentorship stipend | 0% | Idea / Pre-incorporation, Solo Founder Friendly | Cohort | [Official](https://mentorship.linuxfoundation.org/) |
+| [Microsoft Imagine Cup 2027](https://zeroequity.fund/program/microsoft-imagine-cup-2027) | Microsoft for Startups | 1st place: $250,000 cash + $1M in Microsoft startup credits | 0% | MVP / Pre-revenue, Early Revenue | Fixed (2027-02-28) | [Official](https://imaginecup.microsoft.com/) |
 | [MIT Solve Global Challenges](https://zeroequity.fund/program/mit-solve-challenges) | MIT Solve | $10,000–$100,000+ prizes | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Cohort | [Official](https://solve.mit.edu/challenges) |
 | [Mozilla Open Source Support (MOSS)](https://zeroequity.fund/program/mozilla-open-source-support) | Mozilla | Non-dilutive open-source grants (varies by track) | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Solo Founder Friendly | Rolling | [Official](https://www.mozilla.org/en-US/moss/) |
 | [NLnet Foundation Grants (Open Call)](https://zeroequity.fund/program/nlnet-grants) | NLnet Foundation | €5,000 – €50,000 for a first grant | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Solo Founder Friendly | Fixed (2027-01-03) | [Official](https://nlnet.nl/propose/) |
