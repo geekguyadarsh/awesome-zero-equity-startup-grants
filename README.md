@@ -1,8 +1,8 @@
 # Awesome Zero-Equity Startup Grants & AI Credits
 
-![Programs](https://img.shields.io/badge/verified%200%25--equity%20programs-381-2ea44f) ![Equity](https://img.shields.io/badge/equity%20taken-0%25-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
+![Programs](https://img.shields.io/badge/verified%200%25--equity%20programs-386-2ea44f) ![Equity](https://img.shields.io/badge/equity%20taken-0%25-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
-A curated, open dataset of **381 verified 0%-equity programs** for founders worldwide: startup grants, AI API credits, cloud credits, fellowships, and SaaS perks. None of them take equity.
+A curated, open dataset of **386 verified 0%-equity programs** for founders worldwide: startup grants, AI API credits, cloud credits, fellowships, and SaaS perks. None of them take equity.
 
 Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of non-dilutive startup funding for founders worldwide. Each program below links to its ZeroEquity page with eligibility details, deadlines and application gotchas, plus the official application page.
 
@@ -19,29 +19,29 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 
 | Category | Programs | Share |
 | --- | ---: | ---: |
-| [AI Credits](#ai-credits) | 63 | 16.5% |
-| [Cloud Credits](#cloud-credits) | 79 | 20.7% |
-| [Government Grants](#government-grants) | 88 | 23.1% |
-| [Private Grants](#private-grants) | 51 | 13.4% |
-| [Fellowships](#fellowships) | 24 | 6.3% |
-| [SaaS and Startup Perks](#saas-and-startup-perks) | 76 | 19.9% |
-| **Total** | **381** | **100%** |
+| [AI Credits](#ai-credits) | 64 | 16.6% |
+| [Cloud Credits](#cloud-credits) | 82 | 21.2% |
+| [Government Grants](#government-grants) | 88 | 22.8% |
+| [Private Grants](#private-grants) | 51 | 13.2% |
+| [Fellowships](#fellowships) | 24 | 6.2% |
+| [SaaS and Startup Perks](#saas-and-startup-perks) | 77 | 19.9% |
+| **Total** | **386** | **100%** |
 
-- 274 of 381 programs accept rolling applications.
-- 5 of 381 programs are marked closed to new applications (see the Deadline column); where the provider replaced a closed program, the data files name the replacement in `replacedBy`.
-- 209 of 381 programs are marked solo founder friendly.
-- 271 of 381 programs are open globally; the rest are limited to specific countries or regions (see the Regions column in the data files).
+- 279 of 386 programs accept rolling applications.
+- 5 of 386 programs are marked closed to new applications (see the Deadline column); where the provider replaced a closed program, the data files name the replacement in `replacedBy`.
+- 214 of 386 programs are marked solo founder friendly.
+- 276 of 386 programs are open globally; the rest are limited to specific countries or regions (see the Regions column in the data files).
 - Most recent verification date in the dataset: 2026-12-30.
 - Last updated: 2026-12-30.
 
 ## Contents
 
-- [AI Credits](#ai-credits) (63)
-- [Cloud Credits](#cloud-credits) (79)
+- [AI Credits](#ai-credits) (64)
+- [Cloud Credits](#cloud-credits) (82)
 - [Government Grants](#government-grants) (88)
 - [Private Grants](#private-grants) (51)
 - [Fellowships](#fellowships) (24)
-- [SaaS and Startup Perks](#saas-and-startup-perks) (76)
+- [SaaS and Startup Perks](#saas-and-startup-perks) (77)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -73,6 +73,7 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 | [E2B for Startups](https://zeroequity.fund/program/e2b-for-startups) | E2B | $20,000 in credits | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://e2b.dev/startups) |
 | [ElevenLabs Grants Program](https://zeroequity.fund/program/elevenlabs-grants) | ElevenLabs | 33M characters over 12 months ($5,500+ in value) | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://elevenlabs.io/startup-grants) |
 | [Exa for Startups](https://zeroequity.fund/program/exa-for-startups) | Exa | Up to $15,000 in Exa credits | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://exa.ai/startups) |
+| [Exa Student Credits](https://zeroequity.fund/program/exa-student-credits) | Exa | $100 in Exa API credits (student offer) | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Solo Founder Friendly | Rolling | [Official](https://exa.ai/startups) |
 | [fal for Startups](https://zeroequity.fund/program/fal-startup-program) | fal | Up to $5,000 in generative media & GPU credits | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://fal.ai/startup-program) |
 | [Firecrawl for Startups](https://zeroequity.fund/program/firecrawl-for-startups) | Firecrawl | 2x monthly credits for a year, extra credits capped at $30,000 a year | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.firecrawl.dev/startups) |
 | [Fireworks AI for Startups](https://zeroequity.fund/program/fireworks-ai-startups) | Fireworks AI | Startup inference credits | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://fireworks.ai/solutions/for-startups) |
@@ -126,6 +127,7 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 | [Appwrite for Startups](https://zeroequity.fund/program/appwrite-for-startups) | Appwrite | Up to $20,000 in Appwrite Cloud credits | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://appwrite.io/startups) |
 | [Auth0 for Startups](https://zeroequity.fund/program/auth0-for-startups) | Auth0 (Okta) | 1 year free Auth0 B2B Professional (up to 100k MAU) | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://auth0.com/startups) |
 | [AWS Activate Credits](https://zeroequity.fund/program/aws-activate) | Amazon Web Services | Up to $200,000 (portfolio tier); $1,000–$5,000 for bootstrapped | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://aws.amazon.com/startups/credits/) |
+| [Azure for Students](https://zeroequity.fund/program/azure-for-students) | Microsoft | $100 in Azure credit + free services | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Solo Founder Friendly | Rolling | [Official](https://azure.microsoft.com/en-us/free/students) |
 | [Backblaze Flamethrower Startup Program](https://zeroequity.fund/program/backblaze-flamethrower) | Backblaze | Up to $100,000 in storage credits | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.backblaze.com/flamethrower) |
 | [Build.io Startup Program](https://zeroequity.fund/program/build-io-startup-program) | Build.io | Up to $200,000 in Build.io credits for 12 months (partner referral required) | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://build.io/startups) |
 | [CircleCI for Startups](https://zeroequity.fund/program/circleci-for-startups) | CircleCI | Up to $20,000 in CI/CD compute credits (up to 24 months) | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://circleci.com/startup-program/) |
@@ -154,6 +156,7 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 | [GitLab for Startups](https://zeroequity.fund/program/gitlab-for-startups) | GitLab | 1 year free GitLab Ultimate (up to 20 seats) + 50% off Year 2 | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://about.gitlab.com/solutions/startups/) |
 | [Google for Startups Cloud Program (Start, Scale & AI tiers)](https://zeroequity.fund/program/google-for-startups-cloud-program) | Google Cloud | Up to $350,000 (AI startups); $2,000 Start tier for unfunded startups | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://cloud.google.com/startup) |
 | [Grafana Labs Startup Program](https://zeroequity.fund/program/grafana-labs-startup-program) | Grafana Labs | Up to $100,000 in Grafana Cloud credits | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://grafana.com/blog/grafana-labs-startup-program/) |
+| [Heroku for GitHub Students](https://zeroequity.fund/program/heroku-for-github-students) | Heroku | $312 in Heroku credits ($13/month for 24 months) | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Solo Founder Friendly | Rolling | [Official](https://www.heroku.com/github-students) |
 | [Heroku Open Source Software Credit Program](https://zeroequity.fund/program/heroku-open-source-credits) | Heroku | 12 months of monthly Heroku platform credits (renewable) | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Solo Founder Friendly | Rolling | [Official](https://www.heroku.com/open-source-credit-program/) |
 | [Honeycomb for Builders](https://zeroequity.fund/program/honeycomb-for-builders) | Honeycomb | Honeycomb Pro750 free for 1 year for accelerator startups using OpenTelemetry, or 50% off Pro750 for 1 year for early-stage startups | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.honeycomb.io/honeycomb-for-builders) |
 | [Huawei Cloud Startup Program](https://zeroequity.fund/program/huawei-cloud-startup) | Huawei Cloud | Up to $150,000 in credits | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.huaweicloud.com/intl/en-us/startup/) |
@@ -163,6 +166,7 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 | [Kong for Startups](https://zeroequity.fund/program/kong-for-startups) | Kong | $100,000 in credits + 50% off for 2 years | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://konghq.com/solutions/startup-program) |
 | [Microsoft for Nonprofits Grants](https://zeroequity.fund/program/microsoft-nonprofit-grants) | Microsoft | $2,000/yr Azure + Microsoft 365 | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.microsoft.com/en-us/nonprofits) |
 | [Microsoft for Startups](https://zeroequity.fund/program/microsoft-for-startups) | Microsoft | Up to $150,000 | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.microsoft.com/en-us/startups) |
+| [MongoDB Atlas for Students](https://zeroequity.fund/program/mongodb-atlas-for-students) | MongoDB | $50 in MongoDB Atlas credits (plus free certification) | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Solo Founder Friendly | Rolling | [Official](https://www.mongodb.com/students) |
 | [MongoDB for Startups](https://zeroequity.fund/program/mongodb-for-startups) | MongoDB | Up to $15,000 in Atlas credits | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.mongodb.com/solutions/startups) |
 | [MotherDuck for Startups](https://zeroequity.fund/program/motherduck-startup-program) | MotherDuck | 50% off: $16,000 of MotherDuck ($13,000 in credits plus the $3,000 platform fee waived) for an $8,000 annual commitment | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://motherduck.com/startups/) |
 | [Mux for Startups](https://zeroequity.fund/program/mux-startups) | Mux | $500 in Mux credits, with more possible depending on your investors | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.mux.com/startups) |
@@ -413,6 +417,7 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 | [Framer for Startups](https://zeroequity.fund/program/framer-for-startups) | Framer | 1 year free Framer Pro ($360) + 50,000 Agent credits | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.framer.com/startups/) |
 | [Gem Startup Program](https://zeroequity.fund/program/gem-startup-program) | Gem | Gem All-in-One free for 6 months for startups under 30 employees, then 50% off a paid plan | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.gem.com/solutions/startups) |
 | [GitBook Startups Program](https://zeroequity.fund/program/gitbook-startups-program) | GitBook | Six months of free access to GitBook's full platform | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.gitbook.com/industries/startups) |
+| [GitHub Student Developer Pack](https://zeroequity.fund/program/github-student-developer-pack) | GitHub | Free developer tools, including GitHub Copilot Student | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Solo Founder Friendly | Rolling | [Official](https://education.github.com/pack) |
 | [Google for Nonprofits](https://zeroequity.fund/program/google-for-nonprofits) | Google | $10,000/mo Ad Grants + Workspace | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.google.com/nonprofits/) |
 | [Granola for Startups](https://zeroequity.fund/program/granola-for-startups) | Granola | 1 year free of Granola Business | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.granola.ai/startups) |
 | [GrowthBook Builders Program](https://zeroequity.fund/program/growthbook-builders-program) | GrowthBook | GrowthBook Enterprise free for six months, up to 1 billion events | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.growthbook.io/builders) |

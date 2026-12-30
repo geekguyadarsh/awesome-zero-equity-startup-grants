@@ -747,6 +747,37 @@
     "status": "open"
   },
   {
+    "slug": "exa-student-credits",
+    "name": "Exa Student Credits",
+    "provider": "Exa",
+    "category": "ai-credits",
+    "maxValue": "$100 in Exa API credits (student offer)",
+    "maxValueUsd": 100,
+    "equity": "0% (Non-dilutive)",
+    "deadlineType": "Rolling",
+    "deadlineDate": null,
+    "deadlineText": "Rolling applications, reviewed by Exa's team",
+    "regions": [
+      "Global"
+    ],
+    "stages": [
+      "Idea / Pre-incorporation",
+      "MVP / Pre-revenue",
+      "Solo Founder Friendly"
+    ],
+    "summary": "A separate $100 credit offer for students for Exa's search, contents and web research APIs, listed on the Exa for Startups page. The up-to-$15,000 startup package does not apply to students.",
+    "eligibility": [
+      "Students can apply for $100 in credits instead of the startup package",
+      "Student applications are reviewed by Exa's team",
+      "Credits have no cash value and cannot be combined with other offers"
+    ],
+    "url": "https://exa.ai/startups",
+    "zeroequityUrl": "https://zeroequity.fund/program/exa-student-credits",
+    "verifiedAt": "2026-12-30",
+    "replacedBy": null,
+    "status": "open"
+  },
+  {
     "slug": "fal-startup-program",
     "name": "fal for Startups",
     "provider": "fal",
@@ -2239,6 +2270,37 @@
     "status": "open"
   },
   {
+    "slug": "azure-for-students",
+    "name": "Azure for Students",
+    "provider": "Microsoft",
+    "category": "cloud-credits",
+    "maxValue": "$100 in Azure credit + free services",
+    "maxValueUsd": 100,
+    "equity": "0% (Non-dilutive)",
+    "deadlineType": "Rolling",
+    "deadlineDate": null,
+    "deadlineText": "Rolling sign-up; renew yearly while you are a student",
+    "regions": [
+      "Global"
+    ],
+    "stages": [
+      "Idea / Pre-incorporation",
+      "MVP / Pre-revenue",
+      "Solo Founder Friendly"
+    ],
+    "summary": "$100 in Azure credit to use within 12 months, plus free monthly amounts of popular Azure services, for full-time university students. No credit card needed at sign-up, and it renews yearly while you are a student.",
+    "eligibility": [
+      "Age 18 or older and a full-time student at an accredited, degree-granting two- or four-year institution",
+      "Verify your academic status with your school email address",
+      "No credit card required; one subscription per student"
+    ],
+    "url": "https://azure.microsoft.com/en-us/free/students",
+    "zeroequityUrl": "https://zeroequity.fund/program/azure-for-students",
+    "verifiedAt": "2026-12-30",
+    "replacedBy": null,
+    "status": "open"
+  },
+  {
     "slug": "backblaze-flamethrower",
     "name": "Backblaze Flamethrower Startup Program",
     "provider": "Backblaze",
@@ -3100,6 +3162,37 @@
     "status": "open"
   },
   {
+    "slug": "heroku-for-github-students",
+    "name": "Heroku for GitHub Students",
+    "provider": "Heroku",
+    "category": "cloud-credits",
+    "maxValue": "$312 in Heroku credits ($13/month for 24 months)",
+    "maxValueUsd": 312,
+    "equity": "0% (Non-dilutive)",
+    "deadlineType": "Rolling",
+    "deadlineDate": null,
+    "deadlineText": "Rolling applications through the GitHub Student Developer Pack",
+    "regions": [
+      "Global"
+    ],
+    "stages": [
+      "Idea / Pre-incorporation",
+      "MVP / Pre-revenue",
+      "Solo Founder Friendly"
+    ],
+    "summary": "Heroku platform credits worth $13 a month for 24 months ($312 in total) for students in the GitHub Student Developer Pack, usable on dynos, Heroku Postgres and Key-Value Store.",
+    "eligibility": [
+      "Enrolled in the GitHub Student Developer Pack",
+      "18 years of age or older",
+      "A valid credit or debit card on file; usage above $13 a month is charged"
+    ],
+    "url": "https://www.heroku.com/github-students",
+    "zeroequityUrl": "https://zeroequity.fund/program/heroku-for-github-students",
+    "verifiedAt": "2026-12-30",
+    "replacedBy": null,
+    "status": "open"
+  },
+  {
     "slug": "heroku-open-source-credits",
     "name": "Heroku Open Source Software Credit Program",
     "provider": "Heroku",
@@ -3374,6 +3467,37 @@
     "url": "https://www.microsoft.com/en-us/startups",
     "zeroequityUrl": "https://zeroequity.fund/program/microsoft-for-startups",
     "verifiedAt": "2026-12-17",
+    "replacedBy": null,
+    "status": "open"
+  },
+  {
+    "slug": "mongodb-atlas-for-students",
+    "name": "MongoDB Atlas for Students",
+    "provider": "MongoDB",
+    "category": "cloud-credits",
+    "maxValue": "$50 in MongoDB Atlas credits (plus free certification)",
+    "maxValueUsd": 50,
+    "equity": "0% (Non-dilutive)",
+    "deadlineType": "Rolling",
+    "deadlineDate": null,
+    "deadlineText": "Rolling, through the GitHub Student Developer Pack",
+    "regions": [
+      "Global"
+    ],
+    "stages": [
+      "Idea / Pre-incorporation",
+      "MVP / Pre-revenue",
+      "Solo Founder Friendly"
+    ],
+    "summary": "$50 in MongoDB Atlas credits and a free MongoDB certification for students in the GitHub Student Developer Pack, usable on paid Atlas database clusters.",
+    "eligibility": [
+      "Enrolled in the GitHub Student Developer Pack",
+      "Enrolled in a degree- or diploma-granting program and at least 13 years old",
+      "A credit card or PayPal account linked to your Atlas account to redeem the credits"
+    ],
+    "url": "https://www.mongodb.com/students",
+    "zeroequityUrl": "https://zeroequity.fund/program/mongodb-atlas-for-students",
+    "verifiedAt": "2026-12-30",
     "replacedBy": null,
     "status": "open"
   },
@@ -10421,6 +10545,37 @@
     "url": "https://www.gitbook.com/industries/startups",
     "zeroequityUrl": "https://zeroequity.fund/program/gitbook-startups-program",
     "verifiedAt": "2026-12-22",
+    "replacedBy": null,
+    "status": "open"
+  },
+  {
+    "slug": "github-student-developer-pack",
+    "name": "GitHub Student Developer Pack",
+    "provider": "GitHub",
+    "category": "saas-perks",
+    "maxValue": "Free developer tools, including GitHub Copilot Student",
+    "maxValueUsd": 0,
+    "equity": "0% (Non-dilutive)",
+    "deadlineType": "Rolling",
+    "deadlineDate": null,
+    "deadlineText": "Rolling applications while you are a verified student",
+    "regions": [
+      "Global"
+    ],
+    "stages": [
+      "Idea / Pre-incorporation",
+      "MVP / Pre-revenue",
+      "Solo Founder Friendly"
+    ],
+    "summary": "Free developer tools for verified students from GitHub and its partners, including GitHub Copilot Student, $100 in Azure credit, $13 a month in Heroku credit for 24 months and $50 in MongoDB Atlas credits.",
+    "eligibility": [
+      "Enrolled in a degree- or diploma-granting program, such as a high school, college, university or homeschool",
+      "At least 13 years old with a GitHub personal account",
+      "Proof of current student status, such as an academic email or school ID"
+    ],
+    "url": "https://education.github.com/pack",
+    "zeroequityUrl": "https://zeroequity.fund/program/github-student-developer-pack",
+    "verifiedAt": "2026-12-30",
     "replacedBy": null,
     "status": "open"
   },
