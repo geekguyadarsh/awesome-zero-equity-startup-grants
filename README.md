@@ -1,8 +1,8 @@
 # Awesome Zero-Equity Startup Grants & AI Credits
 
-![Programs](https://img.shields.io/badge/verified%200%25--equity%20programs-386-2ea44f) ![Equity](https://img.shields.io/badge/equity%20taken-0%25-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
+![Programs](https://img.shields.io/badge/verified%200%25--equity%20programs-388-2ea44f) ![Equity](https://img.shields.io/badge/equity%20taken-0%25-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
-A curated, open dataset of **386 verified 0%-equity programs** for founders worldwide: startup grants, AI API credits, cloud credits, fellowships, and SaaS perks. None of them take equity.
+A curated, open dataset of **388 verified 0%-equity programs** for founders worldwide: startup grants, AI API credits, cloud credits, fellowships, and SaaS perks. None of them take equity.
 
 Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of non-dilutive startup funding for founders worldwide. Each program below links to its ZeroEquity page with eligibility details, deadlines and application gotchas, plus the official application page.
 
@@ -19,24 +19,24 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 
 | Category | Programs | Share |
 | --- | ---: | ---: |
-| [AI Credits](#ai-credits) | 64 | 16.6% |
-| [Cloud Credits](#cloud-credits) | 82 | 21.2% |
-| [Government Grants](#government-grants) | 88 | 22.8% |
-| [Private Grants](#private-grants) | 51 | 13.2% |
+| [AI Credits](#ai-credits) | 66 | 17.0% |
+| [Cloud Credits](#cloud-credits) | 82 | 21.1% |
+| [Government Grants](#government-grants) | 88 | 22.7% |
+| [Private Grants](#private-grants) | 51 | 13.1% |
 | [Fellowships](#fellowships) | 24 | 6.2% |
-| [SaaS and Startup Perks](#saas-and-startup-perks) | 77 | 19.9% |
-| **Total** | **386** | **100%** |
+| [SaaS and Startup Perks](#saas-and-startup-perks) | 77 | 19.8% |
+| **Total** | **388** | **100%** |
 
-- 279 of 386 programs accept rolling applications.
-- 5 of 386 programs are marked closed to new applications (see the Deadline column); where the provider replaced a closed program, the data files name the replacement in `replacedBy`.
-- 214 of 386 programs are marked solo founder friendly.
-- 276 of 386 programs are open globally; the rest are limited to specific countries or regions (see the Regions column in the data files).
-- Most recent verification date in the dataset: 2026-12-30.
-- Last updated: 2026-12-30.
+- 281 of 388 programs accept rolling applications.
+- 5 of 388 programs are marked closed to new applications (see the Deadline column); where the provider replaced a closed program, the data files name the replacement in `replacedBy`.
+- 214 of 388 programs are marked solo founder friendly.
+- 278 of 388 programs are open globally; the rest are limited to specific countries or regions (see the Regions column in the data files).
+- Most recent verification date in the dataset: 2026-12-31.
+- Last updated: 2026-12-31.
 
 ## Contents
 
-- [AI Credits](#ai-credits) (64)
+- [AI Credits](#ai-credits) (66)
 - [Cloud Credits](#cloud-credits) (82)
 - [Government Grants](#government-grants) (88)
 - [Private Grants](#private-grants) (51)
@@ -85,10 +85,12 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 | [Linkup Startup Program](https://zeroequity.fund/program/linkup-startup-program) | Linkup | Up to $20,000 in one-time credits (4,000,000+ search API calls) | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.linkup.so/startups) |
 | [LiveKit Startup Program](https://zeroequity.fund/program/livekit-startup-program) | LiveKit | $23,000 in infrastructure and inference credits | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://livekit.com/startups) |
 | [LlamaIndex for Startups](https://zeroequity.fund/program/llamaindex-for-startups) | LlamaIndex | $2,000 in LlamaParse platform credits for one year, plus engineer support in Slack and startup pricing on bulk credits | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.llamaindex.ai/startups) |
+| [Logits Startup Program](https://zeroequity.fund/program/logits-startup-program) | Logits | Up to $100,000 in Logits inference credits (Build $5,000, Launch $25,000, Scale $50,000, Partner $100,000 by invitation) | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://logits.com/startups) |
 | [Modal for Startups](https://zeroequity.fund/program/modal-for-startups) | Modal | Thousands in free serverless GPU credits | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://modal.com/startups) |
 | [Murf Startup Incubator Program](https://zeroequity.fund/program/murf-startup-program) | Murf | $1,500 in Murf API credits for 3 months | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://murf.ai/startup-program) |
 | [Nebius for Startups – Startup Credits](https://zeroequity.fund/program/nebius-for-startups) | Nebius | Up to $50,000 in credits for Nebius AI Cloud or Token Factory, plus 100,000 Tavily credits and engineering support | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://nebius.com/startups) |
 | [Nimble for Startups](https://zeroequity.fund/program/nimble-for-startups) | Nimble | Up to $20,000 in Nimble usage credits, unlocked in three stages | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.nimbleway.com/startups) |
+| [Novita Sandbox Startup Program](https://zeroequity.fund/program/novita-sandbox-startup-program) | Novita AI | Up to $10,000 in Novita Sandbox credits | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://novita.ai/startups) |
 | [NVIDIA Inception](https://zeroequity.fund/program/nvidia-inception) | NVIDIA | Free membership (partner cloud/hardware offers, no fixed credit amount) | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.nvidia.com/en-us/startups/) |
 | [OpenAI for Startups](https://zeroequity.fund/program/openai-for-startups) | OpenAI | Free API credits and rate limit upgrades (via VC partners) | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://openai.com/startups/) |
 | [OpenRouter for Startups](https://zeroequity.fund/program/openrouter-for-startups) | OpenRouter | Up to $3,000 in universal inference credits plus 0% processing fees (platform and BYOK) for 12 months | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://openrouter.ai/startups) |
