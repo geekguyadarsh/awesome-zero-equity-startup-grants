@@ -1,5 +1,36 @@
 [
   {
+    "slug": "abstract-for-startups",
+    "name": "Abstract for Startups",
+    "provider": "Abstract",
+    "category": "ai-credits",
+    "maxValue": "$25,000 in Abstract inference credits",
+    "maxValueUsd": 25000,
+    "equity": "0% (Non-dilutive)",
+    "deadlineType": "Rolling",
+    "deadlineDate": null,
+    "deadlineText": "Rolling applications",
+    "regions": [
+      "Global"
+    ],
+    "stages": [
+      "Idea / Pre-incorporation",
+      "MVP / Pre-revenue",
+      "Early Revenue"
+    ],
+    "summary": "Apply for $25,000 in credits to run robot action models and language models on Abstract inference. The application accepts startups from bootstrapped through Series B+; approved credits go to the Abstract account of your work email.",
+    "eligibility": [
+      "Startup running robot action models or language models",
+      "Any funding stage from bootstrapped through Series B+",
+      "Credits go to the Abstract account of the applying work email; a card must be added to open them"
+    ],
+    "url": "https://abstract.inc/startups",
+    "zeroequityUrl": "https://zeroequity.fund/program/abstract-for-startups",
+    "verifiedAt": "2027-01-01",
+    "replacedBy": null,
+    "status": "open"
+  },
+  {
     "slug": "aikido-startup-discount",
     "name": "Aikido Startup Discount",
     "provider": "Aikido",
@@ -1706,6 +1737,36 @@
     "url": "https://runware.ai/startup-program",
     "zeroequityUrl": "https://zeroequity.fund/program/runware-startup-program",
     "verifiedAt": "2026-12-18",
+    "replacedBy": null,
+    "status": "open"
+  },
+  {
+    "slug": "sail-for-startups",
+    "name": "Sail for Startups",
+    "provider": "Sail Research",
+    "category": "ai-credits",
+    "maxValue": "Up to $10,000 in Sail credits for inference and Sailboxes",
+    "maxValueUsd": 10000,
+    "equity": "0% (Non-dilutive)",
+    "deadlineType": "Rolling",
+    "deadlineDate": null,
+    "deadlineText": "Rolling applications",
+    "regions": [
+      "Global"
+    ],
+    "stages": [
+      "MVP / Pre-revenue",
+      "Early Revenue"
+    ],
+    "summary": "Up to $10,000 in free credits shared between Sail inference (open models with LoRA support) and Sailboxes (persistent sandboxes), plus a shared Slack channel with the Sail team, swag, and coworking and founder events by approval. Open to bootstrapped and funded startups.",
+    "eligibility": [
+      "Bootstrapped or funded startup building with Sail (no VC funding required)",
+      "Each application is reviewed individually; approval and the maximum amount are not guaranteed",
+      "Apply with your Sail account email; approved credits are added to that account"
+    ],
+    "url": "https://sailresearch.com/startups",
+    "zeroequityUrl": "https://zeroequity.fund/program/sail-for-startups",
+    "verifiedAt": "2027-01-01",
     "replacedBy": null,
     "status": "open"
   },
@@ -6312,7 +6373,7 @@
     "zeroequityUrl": "https://zeroequity.fund/program/idex-open-challenge",
     "verifiedAt": "2026-12-22",
     "replacedBy": null,
-    "status": "open"
+    "status": "closed"
   },
   {
     "slug": "imda-spark-singapore",

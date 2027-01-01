@@ -1,8 +1,8 @@
 # Awesome Zero-Equity Startup Grants & AI Credits
 
-![Programs](https://img.shields.io/badge/verified%200%25--equity%20programs-388-2ea44f) ![Equity](https://img.shields.io/badge/equity%20taken-0%25-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
+![Programs](https://img.shields.io/badge/verified%200%25--equity%20programs-390-2ea44f) ![Equity](https://img.shields.io/badge/equity%20taken-0%25-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
-A curated, open dataset of **388 verified 0%-equity programs** for founders worldwide: startup grants, AI API credits, cloud credits, fellowships, and SaaS perks. None of them take equity.
+A curated, open dataset of **390 verified 0%-equity programs** for founders worldwide: startup grants, AI API credits, cloud credits, fellowships, and SaaS perks. None of them take equity.
 
 Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of non-dilutive startup funding for founders worldwide. Each program below links to its ZeroEquity page with eligibility details, deadlines and application gotchas, plus the official application page.
 
@@ -19,24 +19,24 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 
 | Category | Programs | Share |
 | --- | ---: | ---: |
-| [AI Credits](#ai-credits) | 66 | 17.0% |
-| [Cloud Credits](#cloud-credits) | 82 | 21.1% |
-| [Government Grants](#government-grants) | 88 | 22.7% |
+| [AI Credits](#ai-credits) | 68 | 17.4% |
+| [Cloud Credits](#cloud-credits) | 82 | 21.0% |
+| [Government Grants](#government-grants) | 88 | 22.6% |
 | [Private Grants](#private-grants) | 51 | 13.1% |
 | [Fellowships](#fellowships) | 24 | 6.2% |
-| [SaaS and Startup Perks](#saas-and-startup-perks) | 77 | 19.8% |
-| **Total** | **388** | **100%** |
+| [SaaS and Startup Perks](#saas-and-startup-perks) | 77 | 19.7% |
+| **Total** | **390** | **100%** |
 
-- 281 of 388 programs accept rolling applications.
-- 5 of 388 programs are marked closed to new applications (see the Deadline column); where the provider replaced a closed program, the data files name the replacement in `replacedBy`.
-- 214 of 388 programs are marked solo founder friendly.
-- 278 of 388 programs are open globally; the rest are limited to specific countries or regions (see the Regions column in the data files).
-- Most recent verification date in the dataset: 2026-12-31.
-- Last updated: 2026-12-31.
+- 283 of 390 programs accept rolling applications.
+- 6 of 390 programs are marked closed to new applications (see the Deadline column); where the provider replaced a closed program, the data files name the replacement in `replacedBy`.
+- 214 of 390 programs are marked solo founder friendly.
+- 280 of 390 programs are open globally; the rest are limited to specific countries or regions (see the Regions column in the data files).
+- Most recent verification date in the dataset: 2027-01-01.
+- Last updated: 2027-01-01.
 
 ## Contents
 
-- [AI Credits](#ai-credits) (66)
+- [AI Credits](#ai-credits) (68)
 - [Cloud Credits](#cloud-credits) (82)
 - [Government Grants](#government-grants) (88)
 - [Private Grants](#private-grants) (51)
@@ -49,6 +49,7 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 
 | Program | Provider | Max Value | Equity | Stage / Eligibility | Deadline | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Abstract for Startups](https://zeroequity.fund/program/abstract-for-startups) | Abstract | $25,000 in Abstract inference credits | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://abstract.inc/startups) |
 | [Aikido Startup Discount](https://zeroequity.fund/program/aikido-startup-discount) | Aikido | Up to 30% off Aikido for eligible startups and nonprofits | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.aikido.dev/industries/aikido-for-startups) |
 | [Aircall for Startups](https://zeroequity.fund/program/aircall-for-startups) | Aircall | 84% off the Aircall Professional plan (3 users) with 1,000 AI Voice Agent minutes per month in year 1, then 50% off in year 2 | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://aircall.io/startups/) |
 | [Airtable for Startups](https://zeroequity.fund/program/airtable-for-startups) | Airtable | $500 in free credit by direct application, or $2,000 plus extra perks through a partner organization | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://airtable.com/appGGpHNlmMUkfLol/shrghfGlQLt411Tyr) |
@@ -104,6 +105,7 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 | [Resemble AI Builder's Grant](https://zeroequity.fund/program/resemble-ai-builders-grant) | Resemble AI | Up to $30,000 in credits | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.resemble.ai/start/builders-grant-startup-program) |
 | [RunPod Startup Program](https://zeroequity.fund/program/runpod-startup-program) | RunPod | Up to $25,000+ in GPU credits ($1K Starter, $5K Venture) | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.runpod.io/startup-program) |
 | [Runware Startup Program](https://zeroequity.fund/program/runware-startup-program) | Runware | Up to $1,000 starting credits + credit match up to $30,000 | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://runware.ai/startup-program) |
+| [Sail for Startups](https://zeroequity.fund/program/sail-for-startups) | Sail Research | Up to $10,000 in Sail credits for inference and Sailboxes | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://sailresearch.com/startups) |
 | [Speechmatics Startup Program](https://zeroequity.fund/program/speechmatics-startup-program) | Speechmatics | Up to $50,000 in usage credits | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://www.speechmatics.com/startup-program) |
 | [Tavily for Startups](https://zeroequity.fund/program/tavily-for-startups) | Tavily | 100,000 free API credits (6 months) | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://tavily.com/startups) |
 | [Telnyx Startups Program](https://zeroequity.fund/program/telnyx-startups-program) | Telnyx | $20,000 in Telnyx voice AI credits (STT, TTS and LLM inference), usable for 6 months, plus 3 months of engineering support | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly | Rolling | [Official](https://telnyx.com/startups-program) |
@@ -239,7 +241,7 @@ Maintained by [ZeroEquity](https://zeroequity.fund), a 100% free directory of no
 | [ERC Proof of Concept Grant](https://zeroequity.fund/program/erc-proof-of-concept) | European Research Council | €150,000 | 0% | Idea / Pre-incorporation, MVP / Pre-revenue | Cohort | [Official](https://erc.europa.eu/apply-grant/proof-concept) |
 | [EU Innovation Fund (Netherlands RVO Desk)](https://zeroequity.fund/program/netherlands-rvo-innovation-fund) | European Commission / RVO | Non-dilutive clean-tech grants (small-scale €2.5M–€20M+) | 0% | Early Revenue | Cohort | [Official](https://www.rvo.nl/subsidies-financiering/innovation-fund) |
 | [EXIST Business Start-up Grant](https://zeroequity.fund/program/germany-exist-business-startup-grant) | Federal Ministry for Economic Affairs & Climate Action (Germany) | 1-year non-dilutive living stipend + materials & coaching | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Solo Founder Friendly | Rolling | [Official](https://www.exist.de/EXIST/Navigation/EN/Start-up-Funding/EXIST-Business-Start-up-Grant/exist-business-start-up-grant.html) |
-| [iDEX Open Challenge (SPARK Grant)](https://zeroequity.fund/program/idex-open-challenge) | Defence Innovation Organisation, Ministry of Defence | Up to ₹1.5 Crore (SPARK) | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly, DPIIT Registered | Fixed (2026-12-31) | [Official](https://idex.gov.in/challenges) |
+| [iDEX Open Challenge (SPARK Grant)](https://zeroequity.fund/program/idex-open-challenge) | Defence Innovation Organisation, Ministry of Defence | Up to ₹1.5 Crore (SPARK) | 0% | MVP / Pre-revenue, Early Revenue, Solo Founder Friendly, DPIIT Registered | Closed (2026-12-31) | [Official](https://idex.gov.in/challenges) |
 | [IMDA Spark Programme](https://zeroequity.fund/program/imda-spark-singapore) | Infocomm Media Development Authority (Singapore) | Government procurement & grant fast-track | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://www.imda.gov.sg/how-we-can-help/imda-spark) |
 | [Innobooster (Innovation Fund Denmark)](https://zeroequity.fund/program/denmark-innobooster) | Innovation Fund Denmark | DKK 50,000–5,000,000 non-dilutive co-funding | 0% | MVP / Pre-revenue, Early Revenue | Rolling | [Official](https://danmarksinnovationsfond.dk/en/programmes/innobooster/) |
 | [Innofounder (Innovation Fund Denmark)](https://zeroequity.fund/program/denmark-innofounder) | Innovation Fund Denmark | DKK 15,000–30,000/month stipend + DKK 50,000–100,000 grant | 0% | Idea / Pre-incorporation, MVP / Pre-revenue, Solo Founder Friendly | Cohort | [Official](https://danmarksinnovationsfond.dk/en/programmes/innofounder/) |
